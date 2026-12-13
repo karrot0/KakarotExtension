@@ -3,8 +3,8 @@
 import { ContentRating, ExtensionInfo, SourceIntents } from "@paperback/types";
 
 export default {
-  name: "Hitomi",
-  description: "Development stopped on this repo. Check the settings page for a direct link to the new repo hosting updated NHentai and Hitomi sources.",
+  name: "Hitomi (Deprecated)",
+  description: "Development stopped. Please switch to the repo linked in settings.",
   version: "1.6.2",
   icon: "icon.png",
   language: "multi",
