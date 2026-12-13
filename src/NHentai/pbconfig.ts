@@ -3,8 +3,8 @@
 import { ContentRating, ExtensionInfo, SourceIntents } from "@paperback/types";
 
 export default {
-  name: "NHentai",
-  description: "Development stopped on this repo. Check the settings page for a direct link to the new repo hosting updated NHentai and Hitomi sources.",
+  name: "NHentai (Deprecated)",
+  description: "Development stopped. Please switch to the repo linked in settings.",
   version: "2.9.2",
   icon: "icon.png",
   language: "multi",
