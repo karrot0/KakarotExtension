@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-11-06T02:41:40.072Z",
+  "buildTime": "2026-12-27T22:42:02.983Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.91",
     "types": "1.0.0-alpha.91"
@@ -96,29 +96,6 @@
         }
       ],
       "id": "Hentai2read"
-    },
-    {
-      "name": "Hitomi",
-      "description": "Development stopped on this repo. Check the settings page for a direct link to the new repo hosting updated NHentai and Hitomi sources.",
-      "version": "1.6.2",
-      "icon": "icon.png",
-      "language": "multi",
-      "contentRating": "ADULT",
-      "capabilities": [
-        4,
-        64,
-        1,
-        32,
-        16
-      ],
-      "badges": [],
-      "developers": [
-        {
-          "name": "pisshammy",
-          "website": "https://pisshammy.github.io/HammyExtensions/"
-        }
-      ],
-      "id": "Hitomi"
     },
     {
       "name": "Kenmei",
@@ -273,29 +250,6 @@
         }
       ],
       "id": "Mangak"
-    },
-    {
-      "name": "NHentai",
-      "description": "Development stopped on this repo. Check the settings page for a direct link to the new repo hosting updated NHentai and Hitomi sources.",
-      "version": "2.9.2",
-      "icon": "icon.png",
-      "language": "multi",
-      "contentRating": "ADULT",
-      "capabilities": [
-        4,
-        64,
-        1,
-        32,
-        16
-      ],
-      "badges": [],
-      "developers": [
-        {
-          "name": "pisshammy",
-          "website": "https://pisshammy.github.io/HammyExtensions/"
-        }
-      ],
-      "id": "NHentai"
     },
     {
       "name": "NovelFire",
