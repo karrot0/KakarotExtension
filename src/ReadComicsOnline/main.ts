@@ -641,7 +641,7 @@ export class ReadComicsOnlineExtension
         loadImages: false,
       },
       inject,
-      storage: { cookies: [...this.cookieStorageInterceptor.cookies] },
+      storage: { cookies: this.webViewCookies() },
     });
 
     if (storage?.cookies?.length) {
@@ -655,7 +655,20 @@ export class ReadComicsOnlineExtension
 
     return { status: parsed?.status ?? 0, body: parsed?.body ?? "" };
   }
-
+/**
+   * The web view rejects any cookie without an expiry date
+   * ("storage.cookies[n].expires: Expected value of type `Date`, found `undefined`").
+   * Session cookies (no expiry) are common after a Cloudflare bypass, so give
+   * them a far-future expiry and a created date before handing them over.
+   */
+  private webViewCookies(): Cookie[] {
+    const farFuture = new Date(Date.now() + 365 * 24 * 60 * 60 * 1000);
+    return this.cookieStorageInterceptor.cookies.map((c) => ({
+      ...c,
+      expires: c.expires ?? farFuture,
+      created: c.created ?? new Date(),
+    }));
+  }
   private cdnAccessVerified = false;
 
   private async ensureCdnAccess(probeUrl: string): Promise<void> {

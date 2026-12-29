@@ -3,7 +3,7 @@ import { ContentRating, ExtensionInfo, SourceIntents } from "@paperback/types";
 export default {
   name: "ReadComicsOnlineRu",
   description: "Extension that pulls content from readcomicsonline.ru.",
-  version: "1.2",
+  version: "1.3",
   icon: "icon.png",
   language: "en",
   contentRating: ContentRating.EVERYONE,
